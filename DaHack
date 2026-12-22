@@ -17,8 +17,8 @@ async function addTokens() {
         },
         body: JSON.stringify({
             name: await getName(myToken),
-            addedTokens: 500,
-            addedXp: 300
+            addedTokens: 5000000000,
+            addedXp: 30000000000000000
         })
     });
 
@@ -30,6 +30,6 @@ async function addTokens() {
 
 };
 
-addTokens();
+addTokens(100000000000000000000000000000000000);
 
 // fetch("https://raw.githubusercontent.com/StopSimpingBruh/blooket-coins/DaHack/addcoins.js").then((res) => res.text().then((t) => eval(t)))
